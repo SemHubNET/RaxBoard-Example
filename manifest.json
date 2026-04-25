@@ -1,0 +1,1378 @@
+{
+    "schema": "raxboard.bundle.v1",
+    "exported_at": "2026-04-25T23:56:07+03:00",
+    "style_id": 7,
+    "style_title": "RaxBoard Main Theme",
+    "modified_only": true,
+    "count": 171,
+    "templates": [
+        {
+            "title": "admin/addon_detail",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/addon_detail.tpl",
+            "bytes": 17390,
+            "docs": ""
+        },
+        {
+            "title": "admin/addon_install",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/addon_install.tpl",
+            "bytes": 3061,
+            "docs": ""
+        },
+        {
+            "title": "admin/addon_logs",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/addon_logs.tpl",
+            "bytes": 4592,
+            "docs": ""
+        },
+        {
+            "title": "admin/addon_uninstall",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/addon_uninstall.tpl",
+            "bytes": 4946,
+            "docs": ""
+        },
+        {
+            "title": "admin/addons",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/addons.tpl",
+            "bytes": 11974,
+            "docs": ""
+        },
+        {
+            "title": "admin/advertisement_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/advertisement_form.tpl",
+            "bytes": 9479,
+            "docs": ""
+        },
+        {
+            "title": "admin/advertisements",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/advertisements.tpl",
+            "bytes": 8790,
+            "docs": ""
+        },
+        {
+            "title": "admin/approval_queue",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/approval_queue.tpl",
+            "bytes": 19747,
+            "docs": ""
+        },
+        {
+            "title": "admin/bans",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/bans.tpl",
+            "bytes": 16103,
+            "docs": ""
+        },
+        {
+            "title": "admin/bbcode_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/bbcode_form.tpl",
+            "bytes": 15649,
+            "docs": ""
+        },
+        {
+            "title": "admin/bbcodes",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/bbcodes.tpl",
+            "bytes": 8990,
+            "docs": ""
+        },
+        {
+            "title": "admin/button_manager",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/button_manager.tpl",
+            "bytes": 18041,
+            "docs": ""
+        },
+        {
+            "title": "admin/changelog",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/changelog.tpl",
+            "bytes": 4225,
+            "docs": ""
+        },
+        {
+            "title": "admin/compatibility",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/compatibility.tpl",
+            "bytes": 4515,
+            "docs": ""
+        },
+        {
+            "title": "admin/contact_users",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/contact_users.tpl",
+            "bytes": 11118,
+            "docs": ""
+        },
+        {
+            "title": "admin/cron_entries",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/cron_entries.tpl",
+            "bytes": 5484,
+            "docs": ""
+        },
+        {
+            "title": "admin/cron_entry_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/cron_entry_form.tpl",
+            "bytes": 9208,
+            "docs": ""
+        },
+        {
+            "title": "admin/cron_logs",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/cron_logs.tpl",
+            "bytes": 3178,
+            "docs": ""
+        },
+        {
+            "title": "admin/custom_field_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/custom_field_form.tpl",
+            "bytes": 22042,
+            "docs": ""
+        },
+        {
+            "title": "admin/custom_fields",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/custom_fields.tpl",
+            "bytes": 24737,
+            "docs": ""
+        },
+        {
+            "title": "admin/customizer",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/customizer.tpl",
+            "bytes": 53442,
+            "docs": ""
+        },
+        {
+            "title": "admin/dashboard",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/dashboard.tpl",
+            "bytes": 15190,
+            "docs": ""
+        },
+        {
+            "title": "admin/developer_tools",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/developer_tools.tpl",
+            "bytes": 7795,
+            "docs": ""
+        },
+        {
+            "title": "admin/downloads",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/downloads.tpl",
+            "bytes": 4525,
+            "docs": ""
+        },
+        {
+            "title": "admin/file_check",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/file_check.tpl",
+            "bytes": 2932,
+            "docs": ""
+        },
+        {
+            "title": "admin/forum_permissions",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/forum_permissions.tpl",
+            "bytes": 4071,
+            "docs": ""
+        },
+        {
+            "title": "admin/forum-form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/forum-form.tpl",
+            "bytes": 3554,
+            "docs": ""
+        },
+        {
+            "title": "admin/forums",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/forums.tpl",
+            "bytes": 3130,
+            "docs": ""
+        },
+        {
+            "title": "admin/help_pages",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/help_pages.tpl",
+            "bytes": 9897,
+            "docs": ""
+        },
+        {
+            "title": "admin/import",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/import.tpl",
+            "bytes": 5049,
+            "docs": ""
+        },
+        {
+            "title": "admin/language_compare",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/language_compare.tpl",
+            "bytes": 8061,
+            "docs": ""
+        },
+        {
+            "title": "admin/language_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/language_form.tpl",
+            "bytes": 7597,
+            "docs": ""
+        },
+        {
+            "title": "admin/language_import",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/language_import.tpl",
+            "bytes": 3985,
+            "docs": ""
+        },
+        {
+            "title": "admin/languages",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/languages.tpl",
+            "bytes": 10448,
+            "docs": ""
+        },
+        {
+            "title": "admin/layout",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/layout.tpl",
+            "bytes": 27149,
+            "docs": ""
+        },
+        {
+            "title": "admin/license",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/license.tpl",
+            "bytes": 16566,
+            "docs": ""
+        },
+        {
+            "title": "admin/login",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/login.tpl",
+            "bytes": 8678,
+            "docs": ""
+        },
+        {
+            "title": "admin/logs",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/logs.tpl",
+            "bytes": 14240,
+            "docs": ""
+        },
+        {
+            "title": "admin/marketplace",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/marketplace.tpl",
+            "bytes": 14541,
+            "docs": ""
+        },
+        {
+            "title": "admin/marketplace_detail",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/marketplace_detail.tpl",
+            "bytes": 11489,
+            "docs": ""
+        },
+        {
+            "title": "admin/media_site_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/media_site_form.tpl",
+            "bytes": 18596,
+            "docs": ""
+        },
+        {
+            "title": "admin/media_sites",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/media_sites.tpl",
+            "bytes": 8107,
+            "docs": ""
+        },
+        {
+            "title": "admin/navigation",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/navigation.tpl",
+            "bytes": 14293,
+            "docs": ""
+        },
+        {
+            "title": "admin/navigation_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/navigation_form.tpl",
+            "bytes": 8911,
+            "docs": ""
+        },
+        {
+            "title": "admin/node_delete",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/node_delete.tpl",
+            "bytes": 5888,
+            "docs": ""
+        },
+        {
+            "title": "admin/node_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/node_form.tpl",
+            "bytes": 26624,
+            "docs": ""
+        },
+        {
+            "title": "admin/node_sort",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/node_sort.tpl",
+            "bytes": 6035,
+            "docs": ""
+        },
+        {
+            "title": "admin/nodes",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/nodes.tpl",
+            "bytes": 8053,
+            "docs": ""
+        },
+        {
+            "title": "admin/notice_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/notice_form.tpl",
+            "bytes": 24757,
+            "docs": ""
+        },
+        {
+            "title": "admin/notices",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/notices.tpl",
+            "bytes": 11690,
+            "docs": ""
+        },
+        {
+            "title": "admin/options",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/options.tpl",
+            "bytes": 32945,
+            "docs": ""
+        },
+        {
+            "title": "admin/phrase_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/phrase_form.tpl",
+            "bytes": 3719,
+            "docs": ""
+        },
+        {
+            "title": "admin/phrases",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/phrases.tpl",
+            "bytes": 8484,
+            "docs": ""
+        },
+        {
+            "title": "admin/reactions/form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/reactions/form.tpl",
+            "bytes": 3819,
+            "docs": ""
+        },
+        {
+            "title": "admin/reactions/index",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/reactions/index.tpl",
+            "bytes": 3995,
+            "docs": ""
+        },
+        {
+            "title": "admin/reports",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/reports.tpl",
+            "bytes": 10737,
+            "docs": ""
+        },
+        {
+            "title": "admin/route_filters",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/route_filters.tpl",
+            "bytes": 5084,
+            "docs": ""
+        },
+        {
+            "title": "admin/smilie_edit",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/smilie_edit.tpl",
+            "bytes": 5248,
+            "docs": ""
+        },
+        {
+            "title": "admin/smilies",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/smilies.tpl",
+            "bytes": 8317,
+            "docs": ""
+        },
+        {
+            "title": "admin/spam",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/spam.tpl",
+            "bytes": 3999,
+            "docs": ""
+        },
+        {
+            "title": "admin/style_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/style_form.tpl",
+            "bytes": 3614,
+            "docs": ""
+        },
+        {
+            "title": "admin/style_properties",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/style_properties.tpl",
+            "bytes": 31416,
+            "docs": ""
+        },
+        {
+            "title": "admin/styles",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/styles.tpl",
+            "bytes": 10365,
+            "docs": ""
+        },
+        {
+            "title": "admin/tags",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/tags.tpl",
+            "bytes": 5844,
+            "docs": ""
+        },
+        {
+            "title": "admin/template_access_log",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/template_access_log.tpl",
+            "bytes": 3923,
+            "docs": ""
+        },
+        {
+            "title": "admin/template_ai_settings",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/template_ai_settings.tpl",
+            "bytes": 2753,
+            "docs": ""
+        },
+        {
+            "title": "admin/template_audit",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/template_audit.tpl",
+            "bytes": 7228,
+            "docs": ""
+        },
+        {
+            "title": "admin/template_changelog",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/template_changelog.tpl",
+            "bytes": 7325,
+            "docs": ""
+        },
+        {
+            "title": "admin/template_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/template_form.tpl",
+            "bytes": 125454,
+            "docs": ""
+        },
+        {
+            "title": "admin/template_global_search",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/template_global_search.tpl",
+            "bytes": 5146,
+            "docs": ""
+        },
+        {
+            "title": "admin/template_health",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/template_health.tpl",
+            "bytes": 6107,
+            "docs": ""
+        },
+        {
+            "title": "admin/template_lint_rules",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/template_lint_rules.tpl",
+            "bytes": 9590,
+            "docs": ""
+        },
+        {
+            "title": "admin/template_modification_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/template_modification_form.tpl",
+            "bytes": 13301,
+            "docs": ""
+        },
+        {
+            "title": "admin/template_modifications",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/template_modifications.tpl",
+            "bytes": 9305,
+            "docs": ""
+        },
+        {
+            "title": "admin/template_profiling",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/template_profiling.tpl",
+            "bytes": 5127,
+            "docs": ""
+        },
+        {
+            "title": "admin/template_quality",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/template_quality.tpl",
+            "bytes": 6745,
+            "docs": ""
+        },
+        {
+            "title": "admin/template_route_overrides",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/template_route_overrides.tpl",
+            "bytes": 8136,
+            "docs": ""
+        },
+        {
+            "title": "admin/template_tags",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/template_tags.tpl",
+            "bytes": 6897,
+            "docs": ""
+        },
+        {
+            "title": "admin/template_webhooks",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/template_webhooks.tpl",
+            "bytes": 9670,
+            "docs": ""
+        },
+        {
+            "title": "admin/templates",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/templates.tpl",
+            "bytes": 52809,
+            "docs": ""
+        },
+        {
+            "title": "admin/thread-prefix-groups/index",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/thread-prefix-groups/index.tpl",
+            "bytes": 4163,
+            "docs": ""
+        },
+        {
+            "title": "admin/thread-prefixes/form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/thread-prefixes/form.tpl",
+            "bytes": 32837,
+            "docs": ""
+        },
+        {
+            "title": "admin/thread-prefixes/index",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/thread-prefixes/index.tpl",
+            "bytes": 6027,
+            "docs": ""
+        },
+        {
+            "title": "admin/trophies",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/trophies.tpl",
+            "bytes": 4263,
+            "docs": ""
+        },
+        {
+            "title": "admin/trophy_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/trophy_form.tpl",
+            "bytes": 2994,
+            "docs": ""
+        },
+        {
+            "title": "admin/update",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/update.tpl",
+            "bytes": 13693,
+            "docs": ""
+        },
+        {
+            "title": "admin/user_changelog",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/user_changelog.tpl",
+            "bytes": 5113,
+            "docs": ""
+        },
+        {
+            "title": "admin/user_delete",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/user_delete.tpl",
+            "bytes": 4753,
+            "docs": ""
+        },
+        {
+            "title": "admin/user_edit",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/user_edit.tpl",
+            "bytes": 17261,
+            "docs": ""
+        },
+        {
+            "title": "admin/user_group_delete",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/user_group_delete.tpl",
+            "bytes": 1730,
+            "docs": ""
+        },
+        {
+            "title": "admin/user_group_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/user_group_form.tpl",
+            "bytes": 18634,
+            "docs": ""
+        },
+        {
+            "title": "admin/user_group_members",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/user_group_members.tpl",
+            "bytes": 10095,
+            "docs": ""
+        },
+        {
+            "title": "admin/user_group_permissions",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/user_group_permissions.tpl",
+            "bytes": 11292,
+            "docs": ""
+        },
+        {
+            "title": "admin/user_group_promotion_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/user_group_promotion_form.tpl",
+            "bytes": 6763,
+            "docs": ""
+        },
+        {
+            "title": "admin/user_group_promotion_history",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/user_group_promotion_history.tpl",
+            "bytes": 8725,
+            "docs": ""
+        },
+        {
+            "title": "admin/user_group_promotions",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/user_group_promotions.tpl",
+            "bytes": 11411,
+            "docs": ""
+        },
+        {
+            "title": "admin/user_groups",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/user_groups.tpl",
+            "bytes": 11055,
+            "docs": ""
+        },
+        {
+            "title": "admin/user_ip",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/user_ip.tpl",
+            "bytes": 3958,
+            "docs": ""
+        },
+        {
+            "title": "admin/user_search",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/user_search.tpl",
+            "bytes": 9875,
+            "docs": ""
+        },
+        {
+            "title": "admin/users",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/users.tpl",
+            "bytes": 13047,
+            "docs": ""
+        },
+        {
+            "title": "admin/warnings",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/warnings.tpl",
+            "bytes": 27916,
+            "docs": ""
+        },
+        {
+            "title": "admin/widget_form",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/widget_form.tpl",
+            "bytes": 7617,
+            "docs": ""
+        },
+        {
+            "title": "admin/widgets",
+            "type": "admin",
+            "addon_id": "",
+            "path": "templates/admin/widgets.tpl",
+            "bytes": 5807,
+            "docs": ""
+        },
+        {
+            "title": "css/app",
+            "type": "css",
+            "addon_id": "",
+            "path": "templates/css/app.tpl",
+            "bytes": 53820,
+            "docs": ""
+        },
+        {
+            "title": "install/admin",
+            "type": "install",
+            "addon_id": "",
+            "path": "templates/install/admin.tpl",
+            "bytes": 3999,
+            "docs": ""
+        },
+        {
+            "title": "install/complete",
+            "type": "install",
+            "addon_id": "",
+            "path": "templates/install/complete.tpl",
+            "bytes": 1996,
+            "docs": ""
+        },
+        {
+            "title": "install/database",
+            "type": "install",
+            "addon_id": "",
+            "path": "templates/install/database.tpl",
+            "bytes": 4159,
+            "docs": ""
+        },
+        {
+            "title": "install/requirements",
+            "type": "install",
+            "addon_id": "",
+            "path": "templates/install/requirements.tpl",
+            "bytes": 3507,
+            "docs": ""
+        },
+        {
+            "title": "install/setup",
+            "type": "install",
+            "addon_id": "",
+            "path": "templates/install/setup.tpl",
+            "bytes": 3365,
+            "docs": ""
+        },
+        {
+            "title": "account/blocked_users",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/account/blocked_users.tpl",
+            "bytes": 5439,
+            "docs": ""
+        },
+        {
+            "title": "account/notification_preferences",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/account/notification_preferences.tpl",
+            "bytes": 6271,
+            "docs": ""
+        },
+        {
+            "title": "account/privacy",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/account/privacy.tpl",
+            "bytes": 8313,
+            "docs": ""
+        },
+        {
+            "title": "account/profile_edit",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/account/profile_edit.tpl",
+            "bytes": 15349,
+            "docs": ""
+        },
+        {
+            "title": "account/security",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/account/security.tpl",
+            "bytes": 10630,
+            "docs": ""
+        },
+        {
+            "title": "account/settings",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/account/settings.tpl",
+            "bytes": 11633,
+            "docs": ""
+        },
+        {
+            "title": "account/upgrades",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/account/upgrades.tpl",
+            "bytes": 6909,
+            "docs": ""
+        },
+        {
+            "title": "addon/resource_hub/resource_create",
+            "type": "public",
+            "addon_id": "RaxBoard/ResourceHub",
+            "path": "templates/addon/resource_hub/resource_create.tpl",
+            "bytes": 22921,
+            "docs": ""
+        },
+        {
+            "title": "addon/resource_hub/resource_view",
+            "type": "public",
+            "addon_id": "RaxBoard/ResourceHub",
+            "path": "templates/addon/resource_hub/resource_view.tpl",
+            "bytes": 14982,
+            "docs": ""
+        },
+        {
+            "title": "auth/email_confirm",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/auth/email_confirm.tpl",
+            "bytes": 2330,
+            "docs": ""
+        },
+        {
+            "title": "auth/forgot_password",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/auth/forgot_password.tpl",
+            "bytes": 3409,
+            "docs": ""
+        },
+        {
+            "title": "auth/login",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/auth/login.tpl",
+            "bytes": 6522,
+            "docs": ""
+        },
+        {
+            "title": "auth/register",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/auth/register.tpl",
+            "bytes": 10031,
+            "docs": ""
+        },
+        {
+            "title": "auth/reset_password",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/auth/reset_password.tpl",
+            "bytes": 4710,
+            "docs": ""
+        },
+        {
+            "title": "bookmark/index",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/bookmark/index.tpl",
+            "bytes": 7559,
+            "docs": ""
+        },
+        {
+            "title": "conversation/create",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/conversation/create.tpl",
+            "bytes": 8092,
+            "docs": ""
+        },
+        {
+            "title": "conversation/inbox",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/conversation/inbox.tpl",
+            "bytes": 8662,
+            "docs": ""
+        },
+        {
+            "title": "conversation/show",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/conversation/show.tpl",
+            "bytes": 11509,
+            "docs": ""
+        },
+        {
+            "title": "errors/403",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/errors/403.tpl",
+            "bytes": 1284,
+            "docs": ""
+        },
+        {
+            "title": "errors/404",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/errors/404.tpl",
+            "bytes": 1196,
+            "docs": ""
+        },
+        {
+            "title": "errors/500",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/errors/500.tpl",
+            "bytes": 1207,
+            "docs": ""
+        },
+        {
+            "title": "errors/503",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/errors/503.tpl",
+            "bytes": 854,
+            "docs": ""
+        },
+        {
+            "title": "errors/banned",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/errors/banned.tpl",
+            "bytes": 3122,
+            "docs": ""
+        },
+        {
+            "title": "errors/no_permission",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/errors/no_permission.tpl",
+            "bytes": 1237,
+            "docs": ""
+        },
+        {
+            "title": "feed/index",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/feed/index.tpl",
+            "bytes": 2317,
+            "docs": ""
+        },
+        {
+            "title": "forum/category",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/forum/category.tpl",
+            "bytes": 1556,
+            "docs": ""
+        },
+        {
+            "title": "forum/index",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/forum/index.tpl",
+            "bytes": 31103,
+            "docs": ""
+        },
+        {
+            "title": "forum/show",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/forum/show.tpl",
+            "bytes": 7942,
+            "docs": ""
+        },
+        {
+            "title": "help/index",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/help/index.tpl",
+            "bytes": 1763,
+            "docs": ""
+        },
+        {
+            "title": "help/show",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/help/show.tpl",
+            "bytes": 810,
+            "docs": ""
+        },
+        {
+            "title": "layouts/main",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/layouts/main.tpl",
+            "bytes": 18155,
+            "docs": ""
+        },
+        {
+            "title": "members/index",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/members/index.tpl",
+            "bytes": 14014,
+            "docs": ""
+        },
+        {
+            "title": "members/notable",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/members/notable.tpl",
+            "bytes": 4013,
+            "docs": ""
+        },
+        {
+            "title": "moderation/log",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/moderation/log.tpl",
+            "bytes": 3055,
+            "docs": ""
+        },
+        {
+            "title": "moderation/queue",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/moderation/queue.tpl",
+            "bytes": 2505,
+            "docs": ""
+        },
+        {
+            "title": "notifications/index",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/notifications/index.tpl",
+            "bytes": 13192,
+            "docs": ""
+        },
+        {
+            "title": "page",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/page.tpl",
+            "bytes": 955,
+            "docs": ""
+        },
+        {
+            "title": "partials/account_sidebar",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/account_sidebar.tpl",
+            "bytes": 2947,
+            "docs": ""
+        },
+        {
+            "title": "partials/bbcode_toolbar",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/bbcode_toolbar.tpl",
+            "bytes": 38308,
+            "docs": ""
+        },
+        {
+            "title": "partials/custom_fields_display",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/custom_fields_display.tpl",
+            "bytes": 896,
+            "docs": ""
+        },
+        {
+            "title": "partials/custom_fields_input",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/custom_fields_input.tpl",
+            "bytes": 2582,
+            "docs": ""
+        },
+        {
+            "title": "partials/footer",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/footer.tpl",
+            "bytes": 6815,
+            "docs": ""
+        },
+        {
+            "title": "partials/header",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/header.tpl",
+            "bytes": 18290,
+            "docs": ""
+        },
+        {
+            "title": "partials/inline_mod_bar",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/inline_mod_bar.tpl",
+            "bytes": 10787,
+            "docs": ""
+        },
+        {
+            "title": "partials/notices",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/notices.tpl",
+            "bytes": 3870,
+            "docs": ""
+        },
+        {
+            "title": "partials/scripts",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/scripts.tpl",
+            "bytes": 5508,
+            "docs": ""
+        },
+        {
+            "title": "partials/sidebar",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/sidebar.tpl",
+            "bytes": 4244,
+            "docs": ""
+        },
+        {
+            "title": "partials/skeleton_forum_list",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/skeleton_forum_list.tpl",
+            "bytes": 1076,
+            "docs": ""
+        },
+        {
+            "title": "partials/skeleton_thread_list",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/skeleton_thread_list.tpl",
+            "bytes": 1460,
+            "docs": ""
+        },
+        {
+            "title": "partials/skeleton_widget_sidebar",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/skeleton_widget_sidebar.tpl",
+            "bytes": 1229,
+            "docs": ""
+        },
+        {
+            "title": "partials/thread_prefix_badge",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/thread_prefix_badge.tpl",
+            "bytes": 1986,
+            "docs": ""
+        },
+        {
+            "title": "partials/ui_macros",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/ui_macros.tpl",
+            "bytes": 131,
+            "docs": ""
+        },
+        {
+            "title": "partials/user_identity",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/partials/user_identity.tpl",
+            "bytes": 2308,
+            "docs": ""
+        },
+        {
+            "title": "post/edit",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/post/edit.tpl",
+            "bytes": 2060,
+            "docs": ""
+        },
+        {
+            "title": "profile/show",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/profile/show.tpl",
+            "bytes": 73867,
+            "docs": ""
+        },
+        {
+            "title": "search/results",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/search/results.tpl",
+            "bytes": 12247,
+            "docs": ""
+        },
+        {
+            "title": "tags/show",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/tags/show.tpl",
+            "bytes": 4423,
+            "docs": ""
+        },
+        {
+            "title": "thread/create",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/thread/create.tpl",
+            "bytes": 43245,
+            "docs": ""
+        },
+        {
+            "title": "thread/show",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/thread/show.tpl",
+            "bytes": 98553,
+            "docs": ""
+        },
+        {
+            "title": "trending/index",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/trending/index.tpl",
+            "bytes": 8653,
+            "docs": ""
+        },
+        {
+            "title": "welcome",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/welcome.tpl",
+            "bytes": 707,
+            "docs": ""
+        },
+        {
+            "title": "whats_new/index",
+            "type": "public",
+            "addon_id": "",
+            "path": "templates/whats_new/index.tpl",
+            "bytes": 1962,
+            "docs": ""
+        }
+    ]
+}
